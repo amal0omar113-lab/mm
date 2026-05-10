@@ -1,0 +1,218 @@
+DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hand in Hand - تسجيل الدخول</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;family=Almarai:wght@300;400;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#4e3d00",
+                        "on-background": "#1c1c14",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fdf9ec",
+                        "surface-dim": "#dddacd",
+                        "inverse-surface": "#313128",
+                        "surface-container": "#f1eee1",
+                        "surface": "#fdf9ec",
+                        "secondary-container": "#d0e4b7",
+                        "on-secondary-fixed-variant": "#3b4c2a",
+                        "primary-fixed-dim": "#b4cdae",
+                        "surface-container-high": "#ebe8db",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#0c200c",
+                        "on-tertiary-fixed": "#241a00",
+                        "secondary-fixed": "#d5e9bc",
+                        "secondary-fixed-dim": "#b9cda1",
+                        "on-surface-variant": "#434841",
+                        "on-surface": "#1c1c14",
+                        "primary": "#182c17",
+                        "surface-container-low": "#f7f4e7",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f4f1e4",
+                        "on-primary-container": "#96ae91",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "primary-fixed": "#d0eac9",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c3c8be",
+                        "surface-variant": "#e5e3d6",
+                        "on-secondary-fixed": "#111f04",
+                        "on-secondary-container": "#556642",
+                        "surface-tint": "#4e644b",
+                        "primary-container": "#2d422b",
+                        "on-primary-fixed-variant": "#374c34",
+                        "inverse-primary": "#b4cdae",
+                        "tertiary-fixed": "#ffe088",
+                        "background": "#fdf9ec",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "error-container": "#ffdad6",
+                        "outline": "#747970",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#735c00",
+                        "surface-container-highest": "#e5e3d6",
+                        "secondary": "#526440",
+                        "tertiary-container": "#cba72f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Tajawal", "sans-serif"],
+                        "body": ["Almarai", "sans-serif"],
+                        "label": ["Almarai", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-wave-top {
+            position: fixed;
+            top: -5%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, #182c17 0%, #2d422b 100%);
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            opacity: 0.08;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .organic-wave-bottom {
+            position: fixed;
+            bottom: -5%;
+            left: -10%;
+            width: 350px;
+            height: 350px;
+            background: linear-gradient(135deg, #526440 0%, #182c17 100%);
+            border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%;
+            opacity: 0.1;
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen relative overflow-x-hidden selection:bg-secondary-container">
+<!-- Background Organic Shapes -->
+<div class="organic-wave-top"></div>
+<div class="organic-wave-bottom"></div>
+<!-- Navigation Shell (TopAppBar logic) -->
+<header class="bg-[#FDF9EC]/80 backdrop-blur-xl sticky top-0 z-50 flex justify-between items-center w-full px-6 py-4 rtl">
+<button class="text-[#182C17] hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="eco">eco</span>
+</div>
+</header>
+<main class="relative z-10 max-w-md mx-auto px-6 pt-4 pb-20">
+<!-- Logo Section -->
+<div class="flex flex-col items-center mb-10">
+<div class="w-24 h-24 rounded-full bg-surface-container-highest flex items-center justify-center mb-6 shadow-[0px_8px_24px_rgba(24,44,23,0.06)] overflow-hidden">
+<img alt="Hand in Hand Logo - Hand in Hand" class="w-full h-full object-cover" data-alt="Hand in Hand logo showing a handshake in a circle with Arabic and English text" src="https://lh3.googleusercontent.com/aida/ADBb0uieU28icvw2DOGdeXeEJPA1O5qc45xTUeproSu8hkUBAdUXOD8sZerhatCu6OzcC313hS6ifVJNQO1ter_PpVz3UtVMi8edkukT4JI5elDeGtYRltg8mazyxeAEBeiMtKbYF-BjqVCdt1EqaYSWP1u5NoW_f1KNHjke8Qf-oVWG229Og-U4Xm7U-1Zo_X4C4XUp-2KxQbhZO0uMrgDLmkomCsVGRVhc677mQT_Rdg-jpUTPyVysSqm_qKFs1HVj-aVPEJYtxOwl4w"/>
+</div>
+<h1 class="font-headline font-extrabold text-3xl text-primary mb-2">تسجيل الدخول</h1>
+<p class="text-secondary font-medium">مرحباً بك في مجتمع يداً بيد</p>
+</div>
+<!-- Sign In Form -->
+<form class="space-y-6">
+<!-- Username Input -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-bold pr-1 text-on-surface-variant">اسم المستخدم</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute right-4 text-outline" data-icon="person">person</span>
+<input class="w-full bg-surface-container-low border border-primary/10 rounded-DEFAULT py-4 pr-12 pl-4 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-outline-variant" placeholder="أدخل اسم المستخدم" type="text"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-bold pr-1 text-on-surface-variant">كلمة السر</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute right-4 text-outline" data-icon="lock">lock</span>
+<input class="w-full bg-surface-container-low border border-primary/10 rounded-DEFAULT py-4 pr-12 pl-12 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-outline-variant" placeholder="أدخل كلمة السر" type="password"/>
+<button class="absolute left-4 text-outline hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Service Selection -->
+<div class="pt-4 space-y-4">
+<p class="font-headline font-bold text-lg text-primary text-center">ما الخدمة التي تريدها من الموقع؟</p>
+<div class="grid grid-cols-2 gap-4">
+<label class="relative flex items-center justify-center p-4 bg-surface-container rounded-DEFAULT border-2 border-transparent cursor-pointer hover:bg-surface-container-high transition-all has-[:checked]:border-primary has-[:checked]:bg-primary-fixed">
+<input class="sr-only" name="service_type" type="radio" value="beneficiary"/>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-2xl" data-icon="diversity_3">diversity_3</span>
+<span class="font-label font-bold">مستفيد</span>
+</div>
+</label>
+<label class="relative flex items-center justify-center p-4 bg-surface-container rounded-DEFAULT border-2 border-transparent cursor-pointer hover:bg-surface-container-high transition-all has-[:checked]:border-primary has-[:checked]:bg-primary-fixed">
+<input checked="" class="sr-only" name="service_type" type="radio" value="donor"/>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-2xl" data-icon="volunteer_activism" data-weight="fill" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span class="font-label font-bold">متبرع</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Region Selection -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-bold pr-1 text-on-surface-variant">حدد منطقتك</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute right-4 text-outline" data-icon="location_on">location_on</span>
+<select class="w-full bg-surface-container-low border border-primary/10 rounded-DEFAULT py-4 pr-12 pl-4 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all appearance-none">
+<option value="makkah">مكة المكرمة</option>
+<option value="riyadh">الرياض</option>
+<option value="jeddah">جدة</option>
+<option value="madinah">المدينة المنورة</option>
+<option value="dammam">الدمام</option>
+</select>
+<span class="material-symbols-outlined absolute left-4 text-outline pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-6">
+<button class="w-full bg-primary text-white font-headline font-bold text-lg py-4 rounded-DEFAULT shadow-[0px_8px_24px_rgba(24,44,23,0.15)] hover:bg-secondary active:scale-95 transition-all flex items-center justify-center gap-2" type="submit">
+                    تسجيل
+                </button>
+</div>
+</form>
+<!-- Secondary Actions -->
+<div class="mt-12 text-center space-y-4">
+<p class="text-on-surface-variant">ليس لديك حساب؟ <a class="text-primary font-bold hover:underline" href="#">أنشئ حساباً جديداً</a></p>
+<div class="flex items-center justify-center gap-6 pt-4">
+<div class="h-[1px] flex-1 bg-outline-variant/30"></div>
+<span class="text-xs font-label text-outline uppercase tracking-widest">أو عبر</span>
+<div class="h-[1px] flex-1 bg-outline-variant/30"></div>
+</div>
+<div class="flex justify-center gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container transition-colors">
+<img alt="Google" class="w-5 h-5" data-alt="google logo colorful icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsltZqi33d-5konKKM2Tg0A6Ov8uhCnKCkFClOOfXjRQaEtMeeURp62Pi-3oRhIJwQOjxhiZerporAVq96pFtRIcW468crbTCXcUy6TUmD1BITzDj9Qw42TZftp_aXCfL6-VV566P0JUsXV0BnBGreuVya6IPT6vNU8gfxV9_3jQUNCjWvRbSVOLqnteD1ODrcyuA8oBINbBWD8TVb1D-irQTC4PUUHyWO-oKznTkvh1B0VbJOK8elv6QtqifxwLwUlnLDzrvllcg"/>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container transition-colors">
+<img alt="Apple" class="w-5 h-5" data-alt="apple logo solid black icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvf97RqhaV8A6VlqdFnpU51YYcwclYr4tTPnvUaX3A6r4QfaSaybe5naI5tX-cnsSNKEPmumPoEIY9EyEQgFZZkcebkNISKXaT0e0JXK0UCndG1mSiArmeak8TKR9lqsLqsvQmGUFTvOvVvnA_sZ1hJmdMPhmJiQAZn_j8TGJQs2KJXcDW1qPF6OcQEW9e3Y_GNn5m_h4I2M4RncrU7I2qy0OAAtX2RhrRBkjrLNzb1AfOfE_k2u53icCt04mqojzVW4lg0zKlYUY"/>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar Suppressed for Transactional Screen as per mandates -->
+</body></html>
